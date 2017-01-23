@@ -3,7 +3,7 @@
 
 
        Contents
-       Introductio
+       Introduction
        Scope	
        Objective	
        Methodology	
@@ -312,7 +312,7 @@ Advantages of Spring MVC Framework-
 •	Supports RESTful URLs.
 •	Annotation based configuration(i.e. you may reduce the metadata file or less of configuration).
 •	Supports to plug with other MVC frameworks like Struts, Struts2, WebWorks etc.
-•	Flexible in supporting different view types like Html, velocity, XML, PDF, Tiles etc.
+•	Flexible in supporting different view types like HTML, velocity, XML, PDF, Tiles etc.
 Front Controller: Front Controller is very important component one which route the all the requests into framework control that means when ever requests land on different controllers it queues that request to the controller of framework without this MVC framework will not may be able to take control of the request at landing at the application. So front controller is not only capture the request but also the following responsibility-
 •	It initialize the framework to cater to the requests.
 •	Load the map of all URLs and the components responsible to handle the request.
@@ -408,7 +408,7 @@ Following are the important points about spring3-servlet.xml file:
 
 •	The [servlet-name]-servlet.xml file will be used to create the beans defined, overriding the definitions of any beans defined with the same name in the global scope.
 •	The <context:component-scan...> tag will be use to activate Spring MVC annotation scanning capability which allows to make use of annotations like @Controller and @RequestMapping etc.
-•	The InternalResourceViewResolver will have rules defined to resolve the view names. As per the above defined rule, a logical view named hello is delegated to a view implementation located at /WEB-INF/jsp/hello.jsp .
+•	The InternalResourceViewResolver will have rules defined to resolve the view names. As per the above defined rule, a logical view named hello is delegated to a view implementation located at /WEB-INF/HTML/hello.html .
 
 @Controller:
 •	Used at the class level
@@ -454,7 +454,7 @@ VideoUrl: https://www.youtube.com/watch?v=PykKv4aHAzA
 
  
 Spring MVC Form Model Implementation
-Create a Java class Product and  under the com.backend.homecontoller.model package respectively. Model classes refer to data-centric classes which encapsulate closely related items.
+Create a Java class Product and  under the com.Chat.model package respectively. Model classes refer to data-centric classes which encapsulate closely related items.
 Model Objects:
 ?	are very common, and are used in almost all applications
 ?	are often central to an application, since they usually model problem domain objects
